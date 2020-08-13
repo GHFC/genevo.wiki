@@ -18,7 +18,7 @@ There are few other inputs and parameters you can set to get the data you want:
   * **Low**: genes with a coverage superior to 20% of the CDS.
   * **Medium**: genes with a coverage superior to 50% of the CDS.
   *  **High**: genes with a coverage superior to 80% of the CDS.
-* **Allele frequency**: the [pN/pS](https://github.com/GHFC/neanderthal-synapse/wiki/Glossary#pnps) was calculated for different single nucleotide polymorphisms (SNP) allele frequency in the population.
+* **Allele frequency**: the [pN/pS](https://github.com/GHFC/genevo/wiki/Glossary#pnps) was calculated for different single nucleotide polymorphisms (SNP) allele frequency in the population.
   * **MAF < 1%**: present only in less than 1% of the population.
   * **MAF < 5%**: present only in less than 5% of the population.
   * **All**: no filter for the MAF.

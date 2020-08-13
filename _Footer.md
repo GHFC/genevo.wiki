@@ -4,6 +4,6 @@
 •
 [Project](https://research.pasteur.fr/en/project/neanderthals-synapse/)
 •
-[Neanderthal](http://neanderthal.pasteur.fr/)
+[GenEvo](http://genevo.pasteur.fr/)
 •
 [Contact](mailto:simon.malesys@pasteur.fr,guillaume.dumas@pasteur.fr?cc=thomas.bourgeron@pasteur.fr)

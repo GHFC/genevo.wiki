@@ -51,12 +51,6 @@ To reset a graph and return its original scale and shape, click on the **reset b
 
 **IMPORTANT**: note that if you still have the cursor in a selection mode, the double click will not work. Click on the zoom or pan button to reset the graph in this way.
 
-## Documentation for a graph
-
-To go to the documentation for a specific graph, just click on the **question mark** in the **control panel**.
-
-It will open a new tab in your browser with the corresponding page of this documentation.
-
 ## Download a graph in PNG
 
 You can download a PNG image of a graph by using the **download button** of the **control panel**.

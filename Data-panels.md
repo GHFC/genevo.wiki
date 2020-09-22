@@ -4,11 +4,9 @@ Several graphs are available, each one displaying specific data related to the g
 
 [[images/bootstrap.png|alt=The bootstrap panel]]
 
-This panel allows you to calculate if your current set of genes is conserved, divergent or neutral in comparison to the genome.
+This panel calculates if your current set of genes is conserved, divergent or neutral in comparison to the genome.
 
 It uses a statistics method called [Bootstrapping](https://github.com/GHFC/genevo/wiki/Glossary#bootstrapping). See the glossary for more information.
-
-Simply click the **Run** button to start the bootstrap. Depending on the traffic of the website, it can take some time.
 
 ## dNdS by taxon
 

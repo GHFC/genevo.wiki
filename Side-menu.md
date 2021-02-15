@@ -14,14 +14,14 @@ The first part of the menu contains information about the state of your request 
 
 ### The genes
 
-The list of genes is displayed below the previous header and contains all the genes matching one of the keywords of your request, or/and every gene belonging by a preset list you selected.
+The list of genes is displayed below the previous header and contains all the genes matching one of the keywords of your request and/or every gene belonging to a preset list you selected.
 
 [[images/side-menu-genes.png|alt=The gene list of the side menu]]
 
-If you leave your cursor over a gene, it will highlight his position in every graph of the interface. It will also display the names of the graphs for which there is no data available.
+If you leave your cursor over a gene, it will highlight his position in every graph of the interface.
 
 Click on the gene to find some extra information:
 
-* **Show Variants**: if some variants are available for the gene, a "Show variants" link will appear. Otherwise, a gray label "No variants" will be displayed instead.
+* **Show Variants**: if some variants are available for the gene, a "Show variants" link will appear.
 * **Brain specificity / expression**: show the specificity or expression in the 3D left hemisphere only for that gene. The window will move automatically to the chart.
-* **NCBI, Ensembl, BioGPS, GTEx Portal, OMIM**: those are links to the gene page of each corresponding website. Note that the OMIM link can be absent since not all genes are in this database.
+* **NCBI, Ensembl, BioGPS, GTEx Portal, OMIM..**: those are links to the gene page of each corresponding website. Note that the OMIM link can be absent since not all genes are in this database.

@@ -6,4 +6,4 @@
 •
 [GenEvo](http://genevo.pasteur.fr/)
 •
-[Contact](mailto:simon.malesys@pasteur.fr,guillaume.dumas@pasteur.fr?cc=thomas.bourgeron@pasteur.fr)
+[Contact](mailto:guillaume.dumas@ppsp.team,simon.malesys@pasteur.fr?cc=thomas.bourgeron@pasteur.fr)

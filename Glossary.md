@@ -1,6 +1,6 @@
 ### Bootstrapping
 
-The bootstrapping is a statistics method that relies on random sampling replacement (see on [Wiki](https://en.wikipedia.org/wiki/Bootstrapping_(statistics))).
+The bootstrapping is a statistics method that relies on random sampling replacement (see on [Wikipedia](https://en.wikipedia.org/wiki/Bootstrapping_(statistics))).
 
 In our case, for each permutation, we took randomly the same number of genes as in the sample within the total set of genes with non-missing dN/dS.
 

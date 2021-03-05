@@ -2,7 +2,7 @@
 
 [Institut Pasteur](https://www.pasteur.fr/en)
 •
-[Project](https://research.pasteur.fr/en/project/neanderthals-synapse/)
+[Project](https://research.pasteur.fr/en/project/genevo-project/)
 •
 [Article](https://doi.org/10.1101/gr.262113.120)
 •

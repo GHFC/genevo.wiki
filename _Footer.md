@@ -8,4 +8,4 @@
 •
 [GenEvo](http://genevo.pasteur.fr/)
 •
-[Contact](mailto:guillaume.dumas@centraliens.net,simon.malesys@pasteur.fr?cc=thomas.bourgeron@pasteur.fr)
+[Contact](mailto:Guillaume%20Dumas%20<guillaume.dumas@centraliens.net>,Simon%20Malesys%20<simon.malesys@pasteur.fr>?cc=Thomas%20Bourgeron%20<thomas.bourgeron@pasteur.fr>)
